@@ -1,174 +1,125 @@
-# 🛸 ALIASIST FILES ABDUCTOR SUITE
+# Aliasist Files Abductor Suite
 
-<div align="center">
+I built Files Abductor to make grabbing video, audio, and files from the web quick and painless. It works with YouTube, direct links, and most media sites, wrapped up in a fun retro alien theme.
 
-<img src="docs/images/logo.svg" width="160" alt="Aliasist Logo" />
-
-### *Abducting files from a galaxy far, far away...*
-
-[![Release](https://img.shields.io/badge/release-v3.0.0-72ff9c.svg?style=for-the-badge&logo=tauri&logoColor=black)](https://github.com/aliasist/aliasist-files-abductor/releases)
-[![Rust](https://img.shields.io/badge/engine-Rust%202021-f74c00.svg?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Tauri](https://img.shields.io/badge/framework-Tauri%20v2-24c8db.svg?style=for-the-badge&logo=tauri&logoColor=black)](https://tauri.app/)
-[![Electron](https://img.shields.io/badge/classic-Electron%20v2.7-47848F.svg?style=for-the-badge&logo=electron&logoColor=white)](https://www.electronjs.org/)
-[![License](https://img.shields.io/badge/license-MIT-63f3ff.svg?style=for-the-badge)](LICENSE)
-
-</div>
-
----
-
-## 🌌 Overview
-
-**Aliasist Files Abductor** is a high-speed, universal media extraction and abduction application designed to download videos, audio tracks, streams, and files from across the internet (YouTube, Vimeo, TikTok, Pixabay, direct URLs, and 1000+ supported sites).
-
-This repository is organized as a **dual-architecture suite**, offering both the next-generation high-performance **Rust + Tauri** rewrite and the original classic **Electron** application.
+This repository holds both desktop versions I've built: the newer **Rust + Tauri** app and the original **Electron** app.
 
 ```
 aliasist-files-abductor/
-├── 🛸 abductor-tauri/       # Modern Rust + Tauri v2 rewrite (v3.0.0) [RECOMMENDED]
-├── 👽 abductor-electron/    # Original Electron + JavaScript/Python app (v2.7.0)
-└── 📖 README.md             # Master documentation & user guide
+├── abductor-tauri/       # Rust + Tauri build (v3.0.0, recommended)
+├── abductor-electron/    # Original Electron build (v2.7.0)
+└── README.md
 ```
 
----
+## Screenshots
 
-## 📸 Visual Showcase & Screenshots
-
-### 🌌 1. Retro UFO Cow-Abduction Splash Sequence
-> *An animated retro space scene — UFO tractor beam abducting a cow, twinkling stars, and real-time status calibration.*
+### 1. Retro cow abduction splash screen
+The opening sequence: a UFO drops down, charges up a tractor beam, and beams up a cow while the engine spins up.
 
 <p align="center">
-  <img src="docs/images/abductor-cow-splash.png" alt="UFO Cow Abduction Splash Screen" width="720" style="border-radius:12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+  <img src="docs/images/abductor-cow-splash.png" alt="UFO Cow Abduction Splash Screen" width="720" style="border-radius:12px;">
 </p>
 
-### 🛸 2. Modern Rust + Tauri Version (`abductor-tauri`)
-> *Ultra-lightweight (~15 MB), instant startup, zero background bloat, bundled sidecar binaries, and glowing cyber Alien theme.*
+### 2. Rust + Tauri app (`abductor-tauri`)
+The current build. Small download (~15 MB), opens almost instantly, and uses very little memory.
 
 <p align="center">
-  <img src="docs/images/tauri-main.png" alt="Tauri Main UI" width="720" style="border-radius:12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+  <img src="docs/images/tauri-main.png" alt="Tauri Main UI" width="720" style="border-radius:12px;">
 </p>
 
-### 👽 3. Classic OG Electron Version (`abductor-electron`)
-> *The original release featuring the retro animated UFO tractor-beam splash sequence, alien sound cues, and classic abduction joke bank.*
+### 3. Original Electron app (`abductor-electron`)
+The first version with the original joke bank and layout.
 
 <p align="center">
-  <img src="docs/images/electron-main.png" alt="Electron Main UI" width="720" style="border-radius:12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+  <img src="docs/images/electron-main.png" alt="Electron Main UI" width="720" style="border-radius:12px;">
 </p>
 
----
+## Comparison
 
-## ⚡ Feature Comparison
-
-| Feature | 🛸 `abductor-tauri` (v3.0.0) | 👽 `abductor-electron` (v2.7.0) |
+| Feature | `abductor-tauri` (v3.0.0) | `abductor-electron` (v2.7.0) |
 | :--- | :---: | :---: |
-| **Core Runtime** | **Rust + Tauri v2** | Node.js + Electron |
-| **Installer Size** | **~15 MB** | ~90 MB |
-| **RAM Consumption** | **~35 MB** | ~180 MB |
-| **Startup Time** | **< 200 ms** | ~1.5s |
-| **Standalone Sidecars** | ✅ Bundled (`yt-dlp` + `ffmpeg`) | Requires host/local dependencies |
-| **Cloudflare Bypass** | ✅ Built-in Chrome Impersonation | ✅ Patched Impersonation args |
-| **Silent Media Handling** | ✅ Full resilient fallback | ✅ Full resilient fallback |
-| **UI Protection** | ✅ Text selection disabled | ✅ Text selection disabled |
-| **Cross-Platform** | ✅ Linux (`.deb`/`.rpm`), Windows (`.exe`), macOS (`.dmg`) | ✅ Linux, Windows, macOS |
+| **Core Runtime** | Rust + Tauri v2 | Node.js + Electron |
+| **Installer Size** | ~15 MB | ~90 MB |
+| **RAM Usage** | ~35 MB | ~180 MB |
+| **Startup** | Under 200 ms | ~1.5s |
+| **Bundled Binaries** | Bundled (`yt-dlp` + `ffmpeg`) | Requires host tools |
+| **Anti-Bot Handling** | Chrome impersonation | Patched impersonation flags |
+| **Platforms** | Linux, Windows, macOS | Linux, Windows, macOS |
 
----
+## Getting started
 
-## 🚀 Getting Started
+### Option 1: Running `abductor-tauri` (Rust + Tauri) (Recommended)
 
-### 🛸 Option 1: Running `abductor-tauri` (Rust + Tauri) — *Recommended*
-
-#### 1. Prerequisites
-- **Node.js** (v18+)
-- **Rust toolchain** (`cargo` and `rustc`):
+#### Prerequisites
+- Node.js (v18+)
+- Rust toolchain (`cargo` and `rustc`):
   ```bash
   curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
   ```
-- **Linux System Libraries** (Debian/Ubuntu):
+- Linux system libraries (Debian/Ubuntu):
   ```bash
   sudo apt update && sudo apt install -y libwebkit2gtk-4.1-dev build-essential curl wget file libssl-dev libayatana-appindicator3-dev librsvg2-dev
   ```
 
-#### 2. Development Mode
+#### Development
 ```bash
 cd abductor-tauri
 npm install
 npm run tauri dev
 ```
 
-#### 3. Compiling Standalone Production Bundles
-To package the app with bundled `yt-dlp` and `ffmpeg` sidecars for your platform:
+#### Building release packages
+To build packages with bundled `yt-dlp` and `ffmpeg` binaries:
 
 ```bash
 cd abductor-tauri
-
-# 1. Fetch platform static binaries
 chmod +x scripts/fetch-binaries.sh
 ./scripts/fetch-binaries.sh
-
-# 2. Build release package (.deb, .rpm, .AppImage / .exe / .dmg)
 npm run tauri build
 ```
-The output installers will be placed in `src-tauri/target/release/bundle/`.
+Installers will be in `src-tauri/target/release/bundle/`.
 
 ---
 
-### 👽 Option 2: Running `abductor-electron` (Original Electron)
+### Option 2: Running `abductor-electron` (Original Electron)
 
-#### 1. Prerequisites
-- **Node.js** (v18+)
-- **npm**
-
-#### 2. Launching the App
+#### Development
 ```bash
 cd abductor-electron
 npm install
 npm run dev
-# (or npm start)
 ```
 
----
+## How it works
 
-## 🧠 Under the Hood
-
-### 🛡️ Cloudflare Anti-Bot Bypass & Impersonation
-Modern video hosting platforms and media services frequently employ Cloudflare anti-bot challenges that reject standard automated scripts with HTTP 403 Forbidden errors. 
-
-**Aliasist Files Abductor** addresses this by executing `yt-dlp` with browser impersonation:
+### Bypassing bot blocks
+A lot of video sites block generic download scripts with 403 Forbidden errors. Files Abductor runs `yt-dlp` with browser impersonation:
 ```bash
 yt-dlp --impersonate chrome --extractor-args "generic:impersonate" <URL>
 ```
-This enables TLS JA3/JA4 fingerprint spoofing to securely abduct streams without triggering bot challenges.
+This matches real Chrome TLS signatures so requests go through cleanly.
 
-### 🎥 Resilient Format Selection
-To prevent crashes when abducting silent video clips (such as Pixabay stock footage without an audio stream), both engines utilize a multi-stage format selector:
+### Handling silent clips
+Stock video sites often have video without an audio track, which can cause some downloaders to fail. Files Abductor uses a fallback format chain:
 ```text
 bestvideo*[vcodec^=avc1]+bestaudio[acodec^=mp4a]/bestvideo*[vcodec^=avc1]+bestaudio[ext=m4a]/bestvideo*+bestaudio/bestvideo*/best
 ```
-This guarantees flawless extraction whether the source is a 4K multi-track container, a silent clip, or a raw single stream.
+This keeps silent clips and full multi-track videos downloading without crashing.
 
----
+## Downloads and Releases
 
-## 📦 Downloads & Releases
+Pre-built binaries are on the GitHub Releases page:
 
-Pre-compiled binary releases for all major platforms can be downloaded directly from the GitHub Releases page:
+- **Linux**: `.deb`, `.rpm`, `.AppImage`
+- **Windows**: `.exe` installer or standalone
+- **macOS**: `.dmg`
 
-- **Linux**: `.deb` (Debian/Ubuntu), `.rpm` (Fedora/RHEL), `.AppImage`
-- **Windows**: `.exe` (Setup Installer / Standalone), `.msi`
-- **macOS**: `.dmg` (Apple Silicon & Intel)
+👉 [Download the latest release](https://github.com/aliasist/aliasist-files-abductor/releases)
 
-👉 **[Download Latest Release](https://github.com/aliasist/aliasist-files-abductor/releases)**
+## License
 
----
+Licensed under the MIT License. See [LICENSE](LICENSE).
 
-## 👽 Author & Community
+## Contact
 
-- **Creator:** `dev_aliasist`
-- **Website:** [www.aliasist.com](https://www.aliasist.com)
-- **Repository:** [github.com/aliasist/aliasist-files-abductor](https://github.com/aliasist/aliasist-files-abductor)
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
-*Disclaimer: You are solely responsible for verifying permissions and rights for any media abducted. Don't be a space pirate!* 🛸
+[aliasist.com](https://www.aliasist.com) | dev@aliasist.com

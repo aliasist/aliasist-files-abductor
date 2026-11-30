@@ -21,7 +21,9 @@ function createWindow() {
     height: 580,
     center: true,
     backgroundColor: '#05080d',
-    icon: path.join(__dirname, 'assets', 'alien_icon.ico'),
+    icon: process.platform === 'win32'
+      ? path.join(__dirname, 'assets', 'icon.ico')
+      : path.join(__dirname, 'assets', 'icon.png'),
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'), // CRITICAL: Points to the bridge
       contextIsolation: true,
